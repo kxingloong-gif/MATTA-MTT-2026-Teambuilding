@@ -1,0 +1,395 @@
+{
+  "version": "0.4",
+  "title": "Quick Team Recharge Landing Page",
+  "type": "page",
+  "content": [
+    {
+      "id": "sec_hero",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {"unit": "px", "size": 1140},
+        "padding": {"unit": "px", "top": "96", "right": "20", "bottom": "88", "left": "20", "isLinked": false},
+        "background_background": "classic",
+        "background_color": "#F6F9FC",
+        "direction": "row",
+        "gap": "30"
+      },
+      "elements": [
+        {
+          "id": "hero_col_left",
+          "elType": "container",
+          "settings": {
+            "_flex_size": "55",
+            "direction": "column",
+            "justify_content": "center",
+            "padding": {"unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": false}
+          },
+          "elements": [
+            {
+              "id": "hero_h1",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Build Stronger Teams. In Sabah.",
+                "header_size": "h1",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_weight": "700",
+                "typography_font_size": {"unit": "px", "size": 56},
+                "title_color": "#0F3B66"
+              }
+            },
+            {
+              "id": "hero_sub",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "A short island-based corporate retreat for teams that need to reconnect, recharge, and have fun together.",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {"unit": "px", "size": 20},
+                "text_color": "#374151"
+              }
+            },
+            {
+              "id": "hero_highlights",
+              "elType": "container",
+              "settings": {
+                "direction": "row",
+                "wrap": "wrap",
+                "gap": "12",
+                "padding": {"unit": "px", "top": "8", "right": "0", "bottom": "24", "left": "0", "isLinked": false}
+              },
+              "elements": [
+                {
+                  "id": "highlight_1",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "settings": {
+                    "title_text": "3D2N",
+                    "description_text": "",
+                    "selected_icon": {"value": "fas fa-sun", "library": "fa-solid"},
+                    "view": "stacked",
+                    "shape": "circle",
+                    "icon_color": "#FFC107",
+                    "title_color": "#0F3B66"
+                  }
+                },
+                {
+                  "id": "highlight_2",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "settings": {
+                    "title_text": "Manukan Island teambuilding",
+                    "description_text": "",
+                    "selected_icon": {"value": "fas fa-umbrella-beach", "library": "fa-solid"},
+                    "view": "stacked",
+                    "shape": "circle",
+                    "icon_color": "#FFC107",
+                    "title_color": "#0F3B66"
+                  }
+                },
+                {
+                  "id": "highlight_3",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "settings": {
+                    "title_text": "Ideal for short company retreats",
+                    "description_text": "",
+                    "selected_icon": {"value": "fas fa-users", "library": "fa-solid"},
+                    "view": "stacked",
+                    "shape": "circle",
+                    "icon_color": "#FFC107",
+                    "title_color": "#0F3B66"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "hero_btn",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Enquire Now",
+                "link": {"url": "#final-cta"},
+                "align": "left",
+                "size": "lg",
+                "button_text_color": "#FFFFFF",
+                "background_color": "#F05A28",
+                "border_radius": {"unit": "px", "top": "999", "right": "999", "bottom": "999", "left": "999", "isLinked": true}
+              }
+            }
+          ]
+        },
+        {
+          "id": "hero_col_right",
+          "elType": "container",
+          "settings": {
+            "_flex_size": "45",
+            "justify_content": "center",
+            "align_items": "center"
+          },
+          "elements": [
+            {
+              "id": "hero_img",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80"
+                },
+                "image_size": "full",
+                "border_radius": {"unit": "px", "top": "20", "right": "20", "bottom": "20", "left": "20", "isLinked": true}
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_why",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {"unit": "px", "size": 900},
+        "padding": {"unit": "px", "top": "80", "right": "20", "bottom": "80", "left": "20", "isLinked": false},
+        "direction": "column"
+      },
+      "elements": [
+        {
+          "id": "why_h2",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Why Choose This Option",
+            "header_size": "h2",
+            "align": "center",
+            "title_color": "#0F3B66"
+          }
+        },
+        {
+          "id": "why_list",
+          "elType": "widget",
+          "widgetType": "icon-list",
+          "settings": {
+            "icon_list": [
+              {"text": "Best for teams with limited time", "selected_icon": {"value": "fas fa-check-circle", "library": "fa-solid"}},
+              {"text": "Light, engaging, and easy to organise", "selected_icon": {"value": "fas fa-check-circle", "library": "fa-solid"}},
+              {"text": "Great for bonding without a heavy workshop format", "selected_icon": {"value": "fas fa-check-circle", "library": "fa-solid"}}
+            ],
+            "icon_color": "#FFC107"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec_experience",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {"unit": "px", "size": 1140},
+        "padding": {"unit": "px", "top": "84", "right": "20", "bottom": "84", "left": "20", "isLinked": false},
+        "background_background": "classic",
+        "background_color": "#F6F9FC",
+        "direction": "column"
+      },
+      "elements": [
+        {
+          "id": "exp_h2",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Experience Summary",
+            "header_size": "h2",
+            "align": "center",
+            "title_color": "#0F3B66"
+          }
+        },
+        {
+          "id": "exp_grid",
+          "elType": "container",
+          "settings": {"direction": "row", "gap": "18"},
+          "elements": [
+            {
+              "id": "day1",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "title_text": "Day 1",
+                "description_text": "Arrival in Kota Kinabalu, city highlights, dinner and check-in",
+                "selected_icon": {"value": "fas fa-calendar-day", "library": "fa-solid"},
+                "icon_color": "#0F3B66"
+              }
+            },
+            {
+              "id": "day2",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "title_text": "Day 2",
+                "description_text": "Manukan Island teambuilding session with group activities",
+                "selected_icon": {"value": "fas fa-calendar-day", "library": "fa-solid"},
+                "icon_color": "#0F3B66"
+              }
+            },
+            {
+              "id": "day3",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "title_text": "Day 3",
+                "description_text": "Free at leisure before departure",
+                "selected_icon": {"value": "fas fa-calendar-day", "library": "fa-solid"},
+                "icon_color": "#0F3B66"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_included",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {"unit": "px", "size": 1140},
+        "padding": {"unit": "px", "top": "80", "right": "20", "bottom": "80", "left": "20", "isLinked": false},
+        "direction": "row",
+        "gap": "28"
+      },
+      "elements": [
+        {
+          "id": "inc_left",
+          "elType": "container",
+          "settings": {"_flex_size": "50", "direction": "column"},
+          "elements": [
+            {
+              "id": "inc_h2",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {"title": "What’s Included", "header_size": "h2", "title_color": "#0F3B66"}
+            },
+            {
+              "id": "inc_sub",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {"editor": "Everything your company needs for a smooth and enjoyable short retreat."}
+            }
+          ]
+        },
+        {
+          "id": "inc_right",
+          "elType": "container",
+          "settings": {"_flex_size": "50", "direction": "column"},
+          "elements": [
+            {
+              "id": "inc_list",
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "settings": {
+                "icon_list": [
+                  {"text": "2 nights’ accommodation", "selected_icon": {"value": "fas fa-check", "library": "fa-solid"}},
+                  {"text": "Airport, land, and boat transfers", "selected_icon": {"value": "fas fa-check", "library": "fa-solid"}},
+                  {"text": "Meals as per programme", "selected_icon": {"value": "fas fa-check", "library": "fa-solid"}},
+                  {"text": "Island teambuilding session", "selected_icon": {"value": "fas fa-check", "library": "fa-solid"}},
+                  {"text": "Licensed guide", "selected_icon": {"value": "fas fa-check", "library": "fa-solid"}},
+                  {"text": "HRDF-certified facilitator", "selected_icon": {"value": "fas fa-check", "library": "fa-solid"}},
+                  {"text": "Complimentary corporate banner", "selected_icon": {"value": "fas fa-check", "library": "fa-solid"}}
+                ],
+                "icon_color": "#0F3B66"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_bestfor",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {"unit": "px", "size": 1140},
+        "padding": {"unit": "px", "top": "80", "right": "20", "bottom": "80", "left": "20", "isLinked": false},
+        "background_background": "classic",
+        "background_color": "#F6F9FC",
+        "direction": "column"
+      },
+      "elements": [
+        {
+          "id": "best_h2",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {"title": "Best For", "header_size": "h2", "align": "center", "title_color": "#0F3B66"}
+        },
+        {
+          "id": "best_grid",
+          "elType": "container",
+          "settings": {"direction": "row", "wrap": "wrap", "gap": "14"},
+          "elements": [
+            {"id": "best_1", "elType": "widget", "widgetType": "heading", "settings": {"title": "Staff bonding", "header_size": "h4", "align": "center"}},
+            {"id": "best_2", "elType": "widget", "widgetType": "heading", "settings": {"title": "Incentive trips", "header_size": "h4", "align": "center"}},
+            {"id": "best_3", "elType": "widget", "widgetType": "heading", "settings": {"title": "Short annual retreats", "header_size": "h4", "align": "center"}},
+            {"id": "best_4", "elType": "widget", "widgetType": "heading", "settings": {"title": "Teams that prefer fun and relaxed engagement", "header_size": "h4", "align": "center"}}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "final-cta",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {"unit": "px", "size": 900},
+        "padding": {"unit": "px", "top": "88", "right": "20", "bottom": "88", "left": "20", "isLinked": false},
+        "background_background": "gradient",
+        "background_color": "#0F3B66",
+        "background_color_b": "#174F86",
+        "direction": "column",
+        "align_items": "center"
+      },
+      "elements": [
+        {
+          "id": "cta_h2",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Planning a short company retreat?",
+            "header_size": "h2",
+            "align": "center",
+            "title_color": "#FFFFFF"
+          }
+        },
+        {
+          "id": "cta_sub",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "Let us customise this option for your team.",
+            "align": "center",
+            "text_color": "#E5EDF6"
+          }
+        },
+        {
+          "id": "cta_btn",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "Get My Proposal",
+            "link": {"url": "#"},
+            "align": "center",
+            "size": "lg",
+            "button_text_color": "#FFFFFF",
+            "background_color": "#F05A28",
+            "border_radius": {"unit": "px", "top": "999", "right": "999", "bottom": "999", "left": "999", "isLinked": true}
+          }
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes",
+    "content_width": "full_width"
+  }
+}
